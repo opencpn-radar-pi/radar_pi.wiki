@@ -1,3 +1,6 @@
+NOTE: THIS IS ALL SPECULATIVE. THERE ARE NO RELEASES YET! THE SOFTWARE IS REALLY A WORK IN PROGRESS!
+
+
 radar_pi is a plugin for [OpenCPN](http://www.opencpn.org) that allows full integration of certain radar scanners. 
 
 The following radar scanners are supported:
