@@ -14,6 +14,8 @@ The plugin can be operated as the only control station for your scanner, as it a
 
 The plugin has class leading ARPA and MARPA support, supporting 50 ARPA and MARPA targets as well as _target trails_ support comparable to commercial level radars as well as _guard zone_ support. It supports two guard zones per radar as well as two _Electronic Bearing Lines_ (EBL) and Variable Range Markers (VRM) per radar.
 
+The following pages document the plugin for end users:
+
 1. [[Requirements]]
 1. [[Hardware installation (Navico)]]
 1. [[Software installation]]
@@ -23,6 +25,9 @@ The plugin has class leading ARPA and MARPA support, supporting 50 ARPA and MARP
 1. [[Guard zones]]
 1. [[Timed transmit]]
 
+## Further development
+
+For more insight in what it takes to add a new radar type, such as Furuno or Raymarine, see [[Adding new radar types]].
 
 ## Credits
 
