@@ -2,6 +2,8 @@ The Garmin HD and xHD radars are very easy to use with OpenCPN. All you need is 
 
 You can add as many computers as desired, the system will allow operation from all connected MFDs (plotters) and computers.
 
+_Note:_ Unlike the older _GRadar_ plugin, the new common plugin does not distinguish between _slave_ and _master_ mode. You can always control the radar from both an (optional) chartplotter and the OpenCPN computer(s).
+
 ## Shared setup with a Garmin MFD
 
 If you already have a Garmin MFD installed the installation consists of:
