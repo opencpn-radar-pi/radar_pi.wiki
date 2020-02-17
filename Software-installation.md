@@ -28,22 +28,22 @@ Download the latest production version and run the installation package.
 
 You now have a new icon in the toolbar. If the radar has not been detected yet it will show as:
 
-<img src="https://raw.githubusercontent.com/canboat/BR24radar_pi/master/wiki/radar_not_detected.png" width="64" alt="Radar not detected">
+<img src="radar_not_detected.png" width="64" alt="Radar not detected">
 
 and if the radar has been detected it will show:
 
-<img src="https://raw.githubusercontent.com/canboat/BR24radar_pi/master/wiki/radar_standby.png" width="64" alt="Radar standby">
+<img src="radar_standby.png" width="64" alt="Radar standby">
 
 There is also an information window that shows whether the scanner has been detected, and whether there is a valid heading input:
 
-<img src="https://raw.githubusercontent.com/canboat/BR24radar_pi/master/wiki/radar_info.png" width="336" alt="Radar Info">
+<img src="radar_info.png" width="336" alt="Radar Info">
 
 If a condition is not satisfied this dialog will open automatically. You can also open it using the control menu.
 
 As you can see the Info dialog shows whether you have OpenGL mode enabled.
 It also shows whether radar presence has been detected, and its IP address. Until it has it will cycle through all Ethernet cards at the rate of one card every two seconds. In the image above the scanner has not been seen yet and it is listening on the card with IP address 10.0.67.166.
 
-<img src="https://raw.githubusercontent.com/canboat/BR24radar_pi/master/wiki/radar_info_type.png" width="336" alt="Radar Info Type">
+<img src="radar_info_type.png" width="336" alt="Radar Info Type">
 
 In the above image the radar type and firmware release date are shown, this shows that the radar has been detected successfully.
 
