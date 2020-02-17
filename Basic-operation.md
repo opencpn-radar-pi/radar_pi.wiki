@@ -16,7 +16,7 @@ Hiding all radar windows and overlay is useful if you are sailing into a highly 
 
 # The context menu
 
-There are also two entries in the control menu for the radar plugin. The context menu is usually accessed by clicking the right mouse button on the chart window.
+There are also entries in the _context menu_ for the radar plugin. The context menu is usually accessed by clicking the right mouse button on the chart window.
 
 <img src="https://raw.githubusercontent.com/canboat/BR24radar_pi/master/wiki/radar_context_menu.png" width="171" alt="Radar context menu">
 
@@ -32,8 +32,8 @@ Hide or Show radar should be self-explanatory. If chart overlay is enabled the *
 
 <img src="https://raw.githubusercontent.com/canboat/BR24radar_pi/master/wiki/radar_ppi.png" width="497" alt="Radar PPI window">
 
-Either one or two classic radar displays, known as Position Plot Indicators (PPI) by professionals, can be shown. You can hide these if so desired (which makes sense only if you enabled the overlay over the chart).
-You can resize, move or dock them into the chart display. To close them you use the default OS button on the top of the window. To dock them, drag them to the side or bottom of the chart window and wait for a colored rectangle to be drawn over the chart.
+Up to four classic radar displays, known as Position Plot Indicators (PPI) by professionals, can be shown. You can hide these if so desired (which makes sense only if you enabled the overlay over the chart).
+You can resize, move or dock them into the chart display. To close them you use the default OS button on the top of the window. To dock or undock them, open the radar control menu and select ''Windows > Float/Dock PPI''.
 
 The author likes to use two radar ranges with the windows docked on the right side of the display, one above the other. But just try it out to see what you like best.
 
@@ -43,7 +43,7 @@ The PPI window has a *Menu* button that accesses the control menu. If you moved 
 
 # The control menu
 
-Every radar (again, in the case of a 4G you can have two) has its own *control menu*. If radar overlay is enabled and you have hidden the control menu of the radar assigned to radar overlay, press the toolbar icon to access the control menu. If all else fails you can access this using the context menu on the chart display (_Right mouse button > Radar control ..._)
+Every radar has its own *control menu*. If radar overlay is enabled and you have hidden the control menu of the radar assigned to radar overlay, press the toolbar icon to access the control menu. If all else fails you can access this using the context menu on the chart display (_Right mouse button > Radar control ..._)
 
 The control menu only shows those options which are functional for the particular state of the radar, and has various sub-menus.
 
@@ -57,7 +57,7 @@ When the radar is not transmitting the menu looks like this:
 |------|---------------|-------|
 |Standby/Transmit|Standby, Transmit|Toggle radar transmit state|
 |Show/hide window|Show window(s), Hide window(s), Show other window|Show or hide the PPI windows|
-|Overlay|Off, On, Radar A, Radar B|Toggles radar overlay over chart|
+|Overlay|Off, On|Toggles radar overlay over chart|
 |Timed Transmit|Off, <x> mins|Chooses time that radar is in standby and then automatically transmits again|
 |Info| | Show information dialog|
 
