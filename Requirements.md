@@ -2,15 +2,15 @@ The plugin has very few hard requirements nowadays, but the functionality does i
 
 ## Radar scanner
 
-It won't come as a surprise to you that you need a supported radar scanner. If you buy new, for a sailboat we recommend the Navico 4G as it is only a little more expensive than a 3G, and it is significantly better in radar performance. It has better definition and more features than the Garmin xHD. The Garmin Fantome is probably better, but we do not yet support this radar.
+It won't come as a surprise to you that you need a supported radar scanner. If you buy new, we recommend the Navico HALO. It has better definition and more features than the Garmin xHD and the older Navico radars.
 
 If you buy secondhand make sure the radar is still working. Like all radome antennas they are susceptible to moisture and not all of them will live to be 20 years old! In fact the low power consumption may actually make this worse as they don't 'heat up'.
 
-## Navico RI-10/11
+## Navico Broadband radars
 
-This is an interface box that injects NMEA 2000 (RI10) or NMEA 0183 (RI11) compass heading and adds it to the radar data stream. An RI box is also needed to satisfy EU RFI (Radio Frequency Interference) standards. It may also help with reducing the risk of damage from thunderstorms.
+The broadband radars come with a small interface box, RI-10/11. This is an interface box that injects NMEA 2000 (RI10) or NMEA 0183 (RI11) compass heading and adds it to the radar data stream. An RI box is also needed to satisfy EU RFI (Radio Frequency Interference) standards. It may also help with reducing the risk of damage from thunderstorms.
 
-The Navico chartplotters require this for radar overlay, but the plugin does not.
+The _Navico chartplotters_ require this for radar overlay, but the plugin does not. 
 
 ## Compass heading
 
@@ -20,4 +20,4 @@ The higher the compass rate the better the picture will be in difficult circumst
 
 ## GPS/GNSS location
 
-The plugin requires a GNSS location (usually GPS) to be able to draw the radar image over the chart (''overlay''). By default it also requires a compass heading, as COG is not useful at low speeds. There is a setting that allows the use of COG for overlay, but it does mean that the radar is not useful at anchor or other zero/low speed situations.
+The plugin requires a GNSS location (usually GPS) to be able to draw the radar image over the chart (''overlay''). By default it also requires a compass heading, as COG is not useful at low speeds. There is a setting that allows the use of COG for overlay, but it does mean that the radar overlay is not useful at anchor or other zero/low speed situations.
