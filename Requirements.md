@@ -6,12 +6,6 @@ It won't come as a surprise to you that you need a supported radar scanner. If y
 
 If you buy secondhand make sure the radar is still working. Like all radome antennas they are susceptible to moisture and not all of them will live to be 20 years old! In fact the low power consumption may actually make this worse as they don't 'heat up'.
 
-## Navico Broadband radars
-
-The broadband radars come with a small interface box, RI-10/11. This is an interface box that injects NMEA 2000 (RI10) or NMEA 0183 (RI11) compass heading and adds it to the radar data stream. An RI box is also needed to satisfy EU RFI (Radio Frequency Interference) standards. It may also help with reducing the risk of damage from thunderstorms.
-
-The _Navico chartplotters_ require this for radar overlay, but the plugin does not. 
-
 ## Compass heading
 
 The plugin requires a compass heading to be able to show the radar image in stabilized, COG up or North up mode. If there is no compass heading it will just show the radar image as received from the scanner, and the image will not be correct during turns or heavy sea conditions that induce yaw.
