@@ -2,10 +2,10 @@
 
 The toolbar button shows the state of the radar:
 
-<img src="https://raw.githubusercontent.com/canboat/BR24radar_pi/master/wiki/radar_not_detected.png" width="64" alt="Radar not detected"> = Radar not detected
-<img src="https://raw.githubusercontent.com/canboat/BR24radar_pi/master/wiki/radar_standby.png" width="64" alt="Radar standby"> = Radar standby
-<img src="https://raw.githubusercontent.com/canboat/BR24radar_pi/master/wiki/radar_transmit.png" width="64" alt="Radar transmit"> = Radar transmitting
-<img src="https://raw.githubusercontent.com/canboat/BR24radar_pi/master/wiki/radar_hidden.png" width="64" alt="Radar hidden"> = Radar windows hidden
+<img src="radar_not_detected.png" width="64" alt="Radar not detected"> = Radar not detected
+<img src="radar_standby.png" width="64" alt="Radar standby"> = Radar standby
+<img src="radar_transmit.png" width="64" alt="Radar transmit"> = Radar transmitting
+<img src="radar_hidden.png" width="64" alt="Radar hidden"> = Radar windows hidden
 
 The action taken when clicking the icon depends on the current state:
 
@@ -18,7 +18,7 @@ Hiding all radar windows and overlay is useful if you are sailing into a highly 
 
 There are also entries in the _context menu_ for the radar plugin. The context menu is usually accessed by clicking the right mouse button on the chart window.
 
-<img src="https://raw.githubusercontent.com/canboat/BR24radar_pi/master/wiki/radar_context_menu.png" width="171" alt="Radar context menu">
+<img src="radar_context_menu.png" width="171" alt="Radar context menu">
 
 These are:
 
@@ -30,14 +30,14 @@ Hide or Show radar should be self-explanatory. If chart overlay is enabled the *
 
 # The PPI window(s)
 
-<img src="https://raw.githubusercontent.com/canboat/BR24radar_pi/master/wiki/radar_ppi.png" width="497" alt="Radar PPI window">
+<img src="radar_ppi.png" width="497" alt="Radar PPI window">
 
 Up to four classic radar displays, known as Position Plot Indicators (PPI) by professionals, can be shown. You can hide these if so desired (which makes sense only if you enabled the overlay over the chart).
 You can resize, move or dock them into the chart display. To close them you use the default OS button on the top of the window. To dock or undock them, open the radar control menu and select ''Windows > Float/Dock PPI''.
 
 The author likes to use two radar ranges with the windows docked on the right side of the display, one above the other. But just try it out to see what you like best.
 
-<img src="https://raw.githubusercontent.com/canboat/BR24radar_pi/master/wiki/radar_ppi_docked.png" width="1323" alt="Radar PPI windows docked">
+<img src="radar_ppi_docked.png" width="1323" alt="Radar PPI windows docked">
 
 The PPI window has a *Menu* button that accesses the control menu. If you moved the PPI window since the last time you accessed the control menu the menu will come up immediately above the Menu button on the PPI window.
 
@@ -51,7 +51,7 @@ The control menu only shows those options which are functional for the particula
 
 When the radar is not transmitting the menu looks like this:
 
-<img src="https://raw.githubusercontent.com/canboat/BR24radar_pi/master/wiki/radar_menu_standby.png" width="166" alt="Radar menu (standby)">
+<img src="radar_menu_standby.png" width="166" alt="Radar menu (standby)">
 
 |Button|Possible values|Purpose|
 |------|---------------|-------|
