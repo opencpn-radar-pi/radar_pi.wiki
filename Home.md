@@ -12,6 +12,8 @@ The following radar scanners are supported:
 
 The plugin can be operated as the only control station for your scanner, as it allows access to all setup operations such as antenna direction correction and antenna height, as well as cooperate in a multi-station setup -- whether multiple OpenCPN installations or one or more MFDs/plotters. In fact using a mixed setup is what 2 out of 3 developers use, and recommend (our laptops and tablets don't work nearly as well outside as the dedicated plotters.)
 
+It supports up to *four* radars, with the dual-range Navico radars counting as two radars, as long as all radars are of a different type. So you can connect both a 4G and a HALO radar and enjoy dual range on both physical radars, combining to four different scans simultaneously on your computer screen.
+
 The plugin has class leading ARPA and MARPA support, supporting 50 ARPA and MARPA targets as well as _target trails_ support comparable to commercial level radars as well as _guard zone_ support. It supports two guard zones per radar as well as two _Electronic Bearing Lines_ (EBL) and Variable Range Markers (VRM) per radar.
 
 The following pages document the plugin for end users:
