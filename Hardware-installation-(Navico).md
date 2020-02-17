@@ -43,7 +43,11 @@ _or_
 
 * Cut the supplied Navico conversion cable that has a RJ45 female connector and a yellow Navico connector in half, and replace the yellow connector with a RJ45 connector.
 
-We recommend always using a 100 Mbit switch in this setup to provide some electrical isolation between the scanner and the computer. We don't know whether the connection between the radar and the RI10 uses the four other wires for some non-Ethernet purposes, so some damage may occur if you insert the radar cable directly into your computer.
+We recommend always using a 100 Mbit switch in this setup to provide further electrical isolation between the scanner and the computer -- this makes your computer safer in case of lightning.
+
+## Network setup
+
+The scanner and the displays communicate using a system called _multicast_. This has the advantage that the data only needs to be sent once, and is received by all displays. Uniquely, it also means that there is no issue with IP addresses, so there is no reliance on DHCP working. _Any IP address is acceptable for all Navico radars._
 
 ## Choosing an Ethernet switch
 
