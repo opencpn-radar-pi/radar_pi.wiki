@@ -75,14 +75,16 @@ There is also an information window that shows whether the scanner has been dete
 If a condition is not satisfied this dialog will open automatically. You can also open it using the control menu.
 
 As you can see the Info dialog shows whether you have OpenGL mode enabled.
-It also shows whether radar presence has been detected, and its IP address. Until it has it will cycle through all Ethernet cards at the rate of one card every two seconds. In the image above the scanner has not been seen yet and it is listening on the card with IP address 10.0.67.166.
+It also shows whether radar presence has been detected, and whether the overlay/heading conditions have been fulfilled.
 
 <img src="radar_info_type.png" width="336" alt="Radar Info Type">
 
-In the above image the radar type and firmware release date are shown, this shows that the radar has been detected successfully.
+In the above image the radar type and serial numbers are shown, this shows that the radar has been detected successfully.
+
+## Heading and position
 
 For **North Up** display and radar overlay you must have a heading sensor attached, either via the RI10/11 (Navico Broadband only, preferred) or via NMEA0183 input to OpenCPN directly. If you use a magnetic sensor the variation is also required, but that is easy to do by enabling the WMM plugin.
 
 For radar overlay you must have a boat position via GNSS input to OpenCPN. The most common is a GPS sensor sending NMEA0183 data.
 
-By customer demand it has been made possible to use Course Over Ground as the heading input, but this is not enabled by default; using compass heading works much better. Go to the _Options > Plugins > Radar > Preferences_ page to enable it. 
+By customer demand it has been made possible to use Course Over Ground from your GPS as the heading input, but this is not enabled by default; using compass heading works much better. Go to the _Options > Plugins > Radar > Preferences_ page to enable it. 
