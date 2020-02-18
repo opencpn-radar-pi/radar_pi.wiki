@@ -24,6 +24,16 @@ Download the latest production version and run the installation package.
 
 * Start OpenCPN
 * Go to Options > Plugins > Radar. Click **Enable**.
+
+![Enable plugin](radar_pi_enable.png)
+
+The plugin should then show the _Radar Selection_ dialog. If it does not, click _Preferences_ for the Radar plugin on the plugin pane.
+
+![Radar Selection](radar_pi_selection.png)
+
+On the selection dialog choose your radar. If you have a dual range radar and want to view multiple ranges, you can choose both the A and B radars. If you intend to use one of your ranges for the chartplotter and one for OpenCPN so they do not interfere, choose only A or B.
+
+* Close the selection dialog.
 * Close the options dialog.
 
 You now have a new icon in the toolbar. If the radar has not been detected yet it will show as:
