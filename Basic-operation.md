@@ -55,12 +55,42 @@ When the radar is not transmitting the menu looks like this:
 
 |Button|Possible values|Purpose|
 |------|---------------|-------|
-|Standby/Transmit|Standby, Transmit|Toggle radar transmit state|
-|Show/hide window|Show window(s), Hide window(s), Show other window|Show or hide the PPI windows|
-|Overlay|Off, On|Toggles radar overlay over chart|
-|Timed Transmit|Off, <x> mins|Chooses time that radar is in standby and then automatically transmits again|
-|Info| | Show information dialog|
+|Adjust| | Change basic settings such as range, gain, clutter |
+|Advanced| |Change advanced settings|
+|View| |Picture orientation and trails|
+|Cursor| |Information and settings driven by the cursor|
+|Guard zones| |Controlling the guard zones|
+|Window| |How the PPI or overlay is displayed|
+|Timed transmit| |Schedule radar transmission|
+|Start/Stop radar|Standby, Transmit|Toggle radar transmit state|
 
-## TODO - Full main menu when transmitting
+_Note:_ Your radar may not support all shown items, in which case they are not shown in the menu.
 
-## TODO -- all other menus
+_Note:_ Unlike earlier releases, all menu items that your radar supports are always shown. If they cannot be enabled they are shown greyed out.
+
+# Adjust menu
+
+![Adjust menu](radar_menu_adjust.png)
+
+# Advanced menu
+
+![Advanced menu](radar_menu_advanced.png)
+
+# View menu
+
+![View menu](radar_menu_view.png)
+
+# Cursor menu
+
+![Cursor menu](radar_menu_cursor.png)
+
+# Guard zones menu
+
+![Guard zones menu](radar_menu_guard_zones.png)
+# Window menu
+
+![Window menu](radar_menu_window.png)
+
+# Timed transmit
+
+![Timed transmit menu](radar_menu_timed_transmit.png)
