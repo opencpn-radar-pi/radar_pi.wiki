@@ -22,7 +22,7 @@ The following pages document the plugin for end users:
 1. [[Hardware installation (Navico)]]
 1. [[Hardware installation (Garmin)]]
 1. [[Software installation]]
-1. [[Basic operation]]
+1. [[Operation]]
 1. [[Preferences]]
 
 ## Further development
