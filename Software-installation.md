@@ -4,7 +4,7 @@ The plugin requires the following software requirements:
 
 * OpenCPN 5.0.
 * Firewall disabled or with exceptions enabled for opencpn.exe.
-* OpenGL mode enabled in OpenCPN. The frequent screen updates produced by a radar make traditional GUI drawing impractical.
+* OpenGL mode enabled in OpenCPN.
 
 ## Firewall
 
@@ -12,6 +12,12 @@ If you use Microsoft Windows, you will generally have a firewall, and some Linux
 As the radars use multicast, it can be hard to setup a firewall rule as you don't just "open" a particular port. The simplest solution is to allow `opencpn.exe` full access to the network for both receive and transmit.
 
 If you have issues with radar detection, for Garmin check the IP address, see [[Hardware installation (Garmin)]]. For all radars, disable the firewall, and if it works then try enabling it with an exception for `opencpn.exe`.
+
+## Enable OpenGL
+
+Go to the OpenCPN _options_ dialog and on the first pane choose _Advanced_. Check that the OpenGL option is activated. The OpenGL drawing mechanism uses the GPU to draw graphics instead of the CPU. This is required for the radar plugin as it provides many moving graphics objects. Most computers produced after 2005 have a GPU and operating system that supports OpenGL. 
+
+_Note:_ If you use a Raspberry Pi 2 or older, performance will be too low. A Raspberry Pi 3 or 4 might work. With the very latest Raspbian it should work but you need to enable OpenGL in the video driver as well.
 
 ## Installing the plugin
 
@@ -35,6 +41,24 @@ On the selection dialog choose your radar. If you have a dual range radar and wa
 
 * Close the selection dialog.
 * Close the options dialog.
+
+_Note:_ On some operating systems the Radar windows appear frozen and do not react to your input when the Options dialog is open; this is a technical restriction caused by the Options dialog being a _modal dialog_. Just close the OpenCPN Options dialog and then the radar windows will react again.
+
+You should now see one or two Position Plot Indicator or _PPI_ windows floating over your OpenCPN window, and maybe also an _Info_ dialog if your radar has not been detected yet.
+
+If the _Info_ dialog shows, watch it carefully for any hints on what is wrong. For instance, in the picture below you see that a Garmin radar was selected but the plugin cannot find an Ethernet interface with the proper network address:
+
+![Info Garmin No Interface](info_garmin_no_interface.png)
+
+Fix the issue(s) mentioned by the _Info_ dialog. If it shows _Initializing_, it is searching all your Ethernet cards for the radar. Once it succeeds, it remembers on which Ethernet card the radar was found and it will be quicker once OpenCPN restarts. If the radar remains initializing immediately after enabling the plugin, try restarting OpenCPN.
+
+The _Info_ dialog shows if:
+* No interface has a proper address (Garmin only)
+* The radar has not been detected yet (all radars send out regular "I'm here" messages)
+* The OpenGL option has not been selected
+* Overlay is desired and True Heading or (Magnetic heading plus Variation) is not present
+
+Once the _Info_ dialog disappears, the radar has been found and is ready for operation.
 
 You now have a new icon in the toolbar. If the radar has not been detected yet it will show as:
 
@@ -61,4 +85,4 @@ For **North Up** display and radar overlay you must have a heading sensor attach
 
 For radar overlay you must have a boat position via GNSS input to OpenCPN. The most common is a GPS sensor sending NMEA0183 data.
 
-By customer demand it has been made possible to use Course Over Ground as the heading input, but we think this is such a bad idea that we have not enabled it by default. Go to the _Options > Plugins > Radar > Preferences_ page to enable it. Please don't enable it and then complain that the overlay is out when you are going slowly or are docked.
+By customer demand it has been made possible to use Course Over Ground as the heading input, but this is not enabled by default; using compass heading works much better. Go to the _Options > Plugins > Radar > Preferences_ page to enable it. 
