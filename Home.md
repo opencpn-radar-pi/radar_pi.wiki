@@ -23,10 +23,7 @@ The following pages document the plugin for end users:
 1. [[Hardware installation (Garmin)]]
 1. [[Software installation]]
 1. [[Basic operation]]
-1. [[Target trails]]
-1. [[Cursor, EBL and VRM]]
-1. [[Guard zones]]
-1. [[Timed transmit]]
+1. [[Preferences]]
 
 ## Further development
 
