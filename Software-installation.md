@@ -38,7 +38,8 @@ The plugin should then show the _Radar Selection_ dialog. If it does not, click 
 ![Radar Selection](radar_pi_selection.png)
 
 On the selection dialog choose your radar. If you have a dual range radar and want to view multiple ranges, you can choose both the A and B radars. If you intend to use one of your ranges for the chartplotter and one for OpenCPN so they do not interfere, choose only A or B.   
-If you have a Navico 3G where the firmware date is before Oct 2014 select radar type BR24. Connect and check the firmware status reported in the _Info_ dialog.
+
+**Note:** If you have a Navico 3G where the firmware date is before Oct 2014 select radar type BR24. Connect and check the firmware status reported in the _Info_ dialog. 
 
 * Close the selection dialog.
 * Close the options dialog.
