@@ -1,6 +1,6 @@
-We are considering merging the RM radar support. 
+We are going to merge the RM radar support originally written by ab2nkovs who never contacted us and just cloned the original BR24 code and then published it here: https://github.com/ab2nkovs/RMRadar_pi -- never to be heard from again. 
 
-As far as we know this will only support the "Pathfinder" models, but we'll see. It is likely to also support 
+As far as we know this will support the RD4xxD models and possibly the older "Pathfinder" models attached to C/E series classic and maybe even SL/RC generation displays, but we'll see.
 
 
 ## List of Raymarine Radome models
