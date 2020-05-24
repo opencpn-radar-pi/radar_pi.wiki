@@ -13,7 +13,7 @@ If you already have a Garmin MFD installed the installation consists of:
 
 You cannot connect the computer to the auxiliary ethernet ports on the scanner, and possibly also not if the chartplotter has multiple Ethernet ports -- the latter is untested.
 
-**IMPORTANT NOTE:** If you do not use a Garmin Ethernet switch, you will need to bypass pin 5 on all ethernet ports connected to a Garmin device. The Garmin devices use pin 5 as a *power up* signal when it is shorted to ground. 
+**IMPORTANT NOTE:** If you do not use a Garmin Ethernet switch, you will need to bypass pin 5 on all ethernet ports connected to a Garmin device. The Garmin devices use pin 5 as a *power up* signal when it is shorted to ground (the shield of the ethernet cable.)
 
 A typical installation with a generic switch would look like this:
 
