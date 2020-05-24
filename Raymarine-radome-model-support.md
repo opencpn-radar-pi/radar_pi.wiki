@@ -1,0 +1,37 @@
+We are considering merging the RM radar support. 
+
+As far as we know this will only support the "Pathfinder" models, but we'll see. It is likely to also support 
+
+
+## List of Raymarine Radome models
+
+| Model   | Interface | Type                | Size  | Features   | Plugin Support |
+|---------|-----------|---------------------|-------|------------|----------------|
+| M92650  | SL/RC     | Magnetron           | 18    |            | ?              |
+| M92650S | SL/RC/CE  | Magnetron           | 18    |            | ?              |
+| M92652  | SL/RC     | Magnetron           | 24    |            | ?              |
+| M92652S | SR/RC/CE  | Magnetron           | 24    |            | ?              |
+| RD218   | CE        | Magnetron           | 18    |            | Yes            |
+| RD424   | CE        | Magnetron           | 24    |            | Yes            |
+| RD418D  | Ethernet  | Magnetron + Digital | 18    |            | Yes            |
+| RD424D  | Ethernet  | Magnetron + Digital | 24    |            | Yes            |
+| RD418HD | Ethernet  | Magnetron + Digital | 18    | MC/48      | ?              |
+| RD424HD | Ethernet  | Magnetron + Digital | 24    | MC/48      | ?              |
+| Q24C    | Eth+WiFi  | Full digital        | 24    |            | NY             |
+| Q24W    | WiFi      | Full digital        | 24    |            | NY             |
+| Q24D    | Eth+Wifi  | Chirp               | 24    | MC/48/DO   | NY             |
+
+Interface:
+* SL = Electronics is in SL Pathfinder display, which generates Ethernet data
+* RC = Electronics is in RC Pathfinder display, which generates Ethernet data
+* CE = Electronics is in C/E Series (Classic) display, which generates Ethernet data
+
+Features:
+* MC = MultiColor, e.g. more bits per "pixel" for more information on signal strength
+* 48 = 48 RPM at closer ranges instead of 24
+* DO = Doppler, uses different color for targets getting nearer or further away
+
+Plugin Support:
+* ? = We hope that this will work, we just don't know yet
+* Yes = This is what the original plugin by ab2knovs (https://github.com/ab2nkovs/RMRadar_pi) claimed to support
+* NY = Not yet, please help if you have such a scanner
