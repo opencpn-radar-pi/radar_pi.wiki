@@ -4,12 +4,14 @@ You can add as many computers as desired, the system will allow operation from a
 
 ## RI10/11
 
-In all installation packages (except Lowrance 3G USA) the scanner also ships with a small black box -- either a RI10 with NMEA 2000 input or a RI11 with NMEA 0183. It uses the data from the heading sensor on the NMEA network to add this to the radar data.
+In all Broadband installation packages (except Lowrance 3G USA) the scanner also ships with a small black box -- either a RI10 with NMEA 2000 input or a RI11 with NMEA 0183. It uses the data from the heading sensor on the NMEA network to add this to the radar data.
 
 * The Navico plotters require heading input to the RI-10/11 for MARPA operation.
 * The plugin uses this heading as the "best" source of heading for radar overlay.
 
 This box also helps isolating the system electrically, and will improve protection of the computer from damage in case of electrical storms (lightning.)
+
+Note that this box is no longer needed with HALO radomes. HALO 4/6/8 apparently come with an interface box, but they don't inject heading we think.
 
 ## Shared setup with a Navico MFD
 
