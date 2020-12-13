@@ -1,4 +1,6 @@
-We are going to merge the RM radar support originally written by ab2nkovs who never contacted us and just cloned the original BR24 code and then published it here: https://github.com/ab2nkovs/RMRadar_pi -- never to be heard from again. 
+Release 5.2.0 contains support for (older) Raymarine radars.
+
+This is based on the raymarine plugin project originally written by ab2nkovs who never contacted us and just cloned the original BR24 code and then published it here: https://github.com/ab2nkovs/RMRadar_pi -- never to be heard from again. 
 
 As far as we know this will support the RD4xxD models and possibly the older "Pathfinder" models attached to C/E series classic and maybe even SL/RC generation displays, but we'll see.
 
