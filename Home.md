@@ -8,6 +8,7 @@ The following radar scanners are supported:
 * Navico Broadband Radar 3G
 * Navico Broadband Radar 4G
 * Navico HALO (20, 20+, 24, 4, 6, 8)
+* [Raymarine (older) radars](Raymarine-radome-model-support)
 * A simple emulator
 
 The plugin can be operated as the only control station for your scanner, as it allows access to all setup operations such as antenna direction correction and antenna height, as well as cooperate in a multi-station setup -- whether multiple OpenCPN installations or one or more MFDs/plotters. In fact using a mixed setup is what 2 out of 3 developers use, and recommend (our laptops and tablets don't work nearly as well outside as the dedicated plotters.)
@@ -31,4 +32,4 @@ For more insight in what it takes to add a new radar type, such as Furuno or Ray
 
 ## Credits
 
-This plugin was initially developed as a BR24 plugin by Dave Cowell who took Dave Register's Garmin plugin and modified it to work with the BR24. Over the years code was contributed by @Hakansv, @douwefokkema, @seandepagnier, @nohal, @chucksk and @canboat. After v3.0 was released the code was changed again to support multiple radar types, and adding Garmin support back in with the help of @trudK45.
+This plugin was initially developed as a BR24 plugin by Dave Cowell who took Dave Register's Garmin plugin and modified it to work with the BR24. Over the years code was contributed by @Hakansv, @douwefokkema, @seandepagnier, @nohal, @chucksk, @ab2nkovs and @canboat. After v3.0 was released the code was changed again to support multiple radar types, and adding Garmin support back in with the help of @trudK45.
