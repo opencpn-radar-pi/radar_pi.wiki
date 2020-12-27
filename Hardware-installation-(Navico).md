@@ -20,11 +20,13 @@ If you already have a Navico MFD installed the installation consists of:
 * Installing an Ethernet switch, or a WiFi router with a built in Ethernet switch. You need a wired port for each device -- the radar, the MFD(s) and the computer running OpenCPN.
 * Connect all devices to the switch.
 
-In all cases you will need at least one RJ45 to Navico radar connector cable. The cheapest solution is to cut Navico Ethernet cables with two yellow connectors at both ends, and crimp a RJ45 connector onto both halves.
+For HALO radars which come with a RJ45 at the end of the radar cable and a RJ45 to Yellow Navico converter cable, you can plug the radar cable into a standard switch directly, and use a standard RJ45 patch cable to connect the converter cable to the switch as well.
+
+If your radar did not come with a RJ45 to Navico radar connector cable, like the 3G or 4G, you can either buy one or make yourself. The cheapest solution is to cut Navico Ethernet cables with two yellow connectors at both ends, and crimp a RJ45 connector onto both halves.
 
 Follow the instructions here to fabricate these: <http://yachtelectronics.blogspot.nl/2010/05/lowrance-yellow-ethernet-cabling.html>.
 
-So for the most common case where you have a single MFD connected to a radar scanner:
+So for the case where you have a single MFD connected to a 3G/4G radar scanner:
 * Cut the ethernet cable between MFD and scanner.
 * Crimp on two RJ45 connectors.
 * Insert these into a switch.
@@ -37,15 +39,11 @@ If your scanner came with a RI10:
 * Crimp on a RJ45 connector.
 * Insert the RJ45 connector into the computer's Ethernet port or a standard Ethernet switch and the other side into the RI10. Install the scanner as detailed in the Navico installation instructions.
 
-If you bought a USA Lowrance 3G scanner:
+If you bought a HALO or USA Lowrance 3G scanner:
 
 * Insert the RJ45 connector from the radar scanner into a standard 100 Mbit switch.
 
-_or_
-
-* Cut the supplied Navico conversion cable that has a RJ45 female connector and a yellow Navico connector in half, and replace the yellow connector with a RJ45 connector.
-
-We recommend always using a 100 Mbit switch in this setup to provide further electrical isolation between the scanner and the computer -- this makes your computer safer in case of lightning.
+We recommend always using an ethernet switch in this setup to provide further electrical isolation between the scanner and the computer -- this makes your computer safer in case of lightning. If you connect the computer directly to the radar scanner you have a higher chance of lightning ruining your computer.
 
 ## Network setup
 
