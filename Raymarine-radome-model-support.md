@@ -2,19 +2,24 @@ Release 5.2.0 contains support for (older) Raymarine radars.
 
 This is based on the raymarine plugin project originally written by ab2nkovs who never contacted us and just cloned the original BR24 code and then published it here: https://github.com/ab2nkovs/RMRadar_pi -- never to be heard from again. 
 
-As far as we know this will support the RD4xxD models and possibly the older "Pathfinder" models attached to C/E series classic and maybe even SL/RC generation displays, but we'll see.
+As far as we know this will support the RD4xxD models and possibly the older "Pathfinder" models attached to E series classic and maybe even SL/RC generation displays, but we'll see.
+
+Note that the common combo of an older Pathfinder analog radome with a (first gen) C series Classic or SL display cannot be used; this is an analog radome connected directly to the radar/chartplotter and neither the display nor scanner has a Seatalk_hs_ port. If your device has a **Raynet** connector, there are conversion cables to Seatalk_hs_ and this might work. Please let us know which device you have exactly, with the exact Ray device type, and which ports it has. 
+
+EVERYTHING YOU DO IS AT YOUR OWN RISK!!
+NOTE THAT THE AUTHORS DO NOT OWN OR HAVE ACCESS TO A RAYMARINE RADAR; IF YOU CAN'T FIND IT HERE PLEASE FIND OUT YOUR SELF AND INFORM US!!
 
 
 ## List of Raymarine Radome models
 
 | Model   | Interface | Type                | Size  | Features   | Plugin Support |
 |---------|-----------|---------------------|-------|------------|----------------|
-| M92650  | SL/RC     | Magnetron           | 18    |            | ?              |
-| M92650S | SL/RC/CE  | Magnetron           | 18    |            | ?              |
-| M92652  | SL/RC     | Magnetron           | 24    |            | ?              |
-| M92652S | SR/RC/CE  | Magnetron           | 24    |            | ?              |
-| RD218   | CE        | Magnetron           | 18    |            | Yes            |
-| RD424   | CE        | Magnetron           | 24    |            | Yes            |
+| M92650  | RL/RC     | Magnetron           | 18    |            | ?              |
+| M92650S | RL/RC/E   | Magnetron           | 18    |            | ?              |
+| M92652  | RL/RC     | Magnetron           | 24    |            | ?              |
+| M92652S | RL/RC/E   | Magnetron           | 24    |            | ?              |
+| RD218   | E         | Magnetron           | 18    |            | Yes            |
+| RD424   | E         | Magnetron           | 24    |            | Yes            |
 | RD418D  | Ethernet  | Magnetron + Digital | 18    |            | Yes            |
 | RD424D  | Ethernet  | Magnetron + Digital | 24    |            | Yes            |
 | RD418HD | Ethernet  | Magnetron + Digital | 18    | MC/48      | ?              |
@@ -24,9 +29,9 @@ As far as we know this will support the RD4xxD models and possibly the older "Pa
 | Q24D    | Eth+Wifi  | Chirp               | 24    | MC/48/DO   | NY             |
 
 Interface:
-* SL = Electronics is in SL Pathfinder display, which generates Ethernet data
-* RC = Electronics is in RC Pathfinder display, which generates Ethernet data
-* CE = Electronics is in C/E Series (Classic) display, which generates Ethernet data
+* RL = Electronics is in RL Pathfinder display, which generates Ethernet data via Seatalk_HS_ port
+* RC = Electronics is in RC Pathfinder display, which generates Ethernet data via Seatalk_HS_ port
+* E = Electronics is in E Series (Classic) display, which generates Ethernet data via Seatalk_HS_ port
 
 Features:
 * MC = MultiColor, e.g. more bits per "pixel" for more information on signal strength
