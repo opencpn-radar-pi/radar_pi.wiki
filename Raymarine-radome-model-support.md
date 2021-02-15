@@ -2,7 +2,7 @@ Release 5.2.0 contains support for (older) Raymarine radars.
 
 This is based on the raymarine plugin project originally written by ab2nkovs who never contacted us and just cloned the original BR24 code and then published it here: https://github.com/ab2nkovs/RMRadar_pi -- never to be heard from again. 
 
-As far as we know this will support the RD4xxD models and possibly the older "Pathfinder" models attached to E series classic and maybe even SL/RC generation displays, but we'll see.
+As far as we know this will support the RD4xxD models and possibly the older "Pathfinder" models attached to E series classic and maybe even RL/RC generation displays, but we'll see.
 
 Note that the common combo of an older Pathfinder analog radome with a (first gen) C series Classic or SL display cannot be used; this is an analog radome connected directly to the radar/chartplotter and neither the display nor scanner has a Seatalk_hs_ port. If your device has a **Raynet** connector, there are conversion cables to Seatalk_hs_ and this might work. Please let us know which device you have exactly, with the exact Ray device type, and which ports it has. 
 
