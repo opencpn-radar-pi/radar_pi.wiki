@@ -4,7 +4,7 @@ This is based on the raymarine plugin project originally written by ab2nkovs who
 
 As far as we know this will support the RD4xxD models and possibly the older "Pathfinder" models attached to E series classic and maybe even RL/RC generation displays, but we'll see.
 
-Note that the common combo of an older Pathfinder analog radome with a (first gen) C series Classic or SL display cannot be used; this is an analog radome connected directly to the radar/chartplotter and neither the display nor scanner has a Seatalk_hs_ port. If your device has a **Raynet** connector, there are conversion cables to Seatalk_hs_ and this might work. Please let us know which device you have exactly, with the exact Ray device type, and which ports it has. 
+Note that the common combo of an older Pathfinder analog radome with a (first gen) C series Classic or SL display cannot be used; this is an analog radome connected directly to the radar/chartplotter and neither the display nor scanner has a Seatalk _hs_ port. If your device has a **Raynet** connector, there are conversion cables to Seatalk_hs_ and this might work. Please let us know which device you have exactly, with the exact Ray device type, and which ports it has. 
 
 EVERYTHING YOU DO IS AT YOUR OWN RISK!!
 NOTE THAT THE AUTHORS DO NOT OWN OR HAVE ACCESS TO A RAYMARINE RADAR; IF YOU CAN'T FIND IT HERE PLEASE FIND OUT YOUR SELF AND INFORM US!!
@@ -29,9 +29,9 @@ NOTE THAT THE AUTHORS DO NOT OWN OR HAVE ACCESS TO A RAYMARINE RADAR; IF YOU CAN
 | Q24D    | Eth+Wifi  | Chirp               | 24    | MC/48/DO   | NY             |
 
 Interface:
-* RL = Electronics is in RL Pathfinder display, which generates Ethernet data via Seatalk_HS_ port
-* RC = Electronics is in RC Pathfinder display, which generates Ethernet data via Seatalk_HS_ port
-* E = Electronics is in E Series (Classic) display, which generates Ethernet data via Seatalk_HS_ port
+* RL = Electronics is in RL Pathfinder display, which generates Ethernet data via Seatalk _hs_ port
+* RC = Electronics is in RC Pathfinder display, which generates Ethernet data via Seatalk _hs_ port
+* E = Electronics is in E Series (Classic) display, which generates Ethernet data via Seatalk _hs_ port
 
 Features:
 * MC = MultiColor, e.g. more bits per "pixel" for more information on signal strength
