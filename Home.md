@@ -11,6 +11,8 @@ The following radar scanners are supported:
 * [Raymarine (older) radars](Raymarine-radome-model-support)
 * A simple emulator
 
+_WARNING_ Newer Garmin radars like xHD2 are NOT supported.
+
 The plugin can be operated as the only control station for your scanner, as it allows access to all setup operations such as antenna direction correction and antenna height, as well as cooperate in a multi-station setup -- whether multiple OpenCPN installations or one or more MFDs/plotters. In fact using a mixed setup is what 2 out of 3 developers use, and recommend (our laptops and tablets don't work nearly as well outside as the dedicated plotters.)
 
 It supports up to *four* radars, with the dual-range Navico radars counting as two radars, as long as all radars are of a different type. So you can connect both a 4G and a HALO radar and enjoy dual range on both physical radars, combining to four different scans simultaneously on your computer screen.
