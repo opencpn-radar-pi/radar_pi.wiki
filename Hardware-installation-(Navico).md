@@ -34,14 +34,20 @@ So for the case where you have a single MFD connected to a 3G/4G radar scanner:
 
 ## Installation with only a scanner
 
-If your scanner came with a RI10:
-* Cut the supplied Navico ethernet cable in half.
-* Crimp on a RJ45 connector.
-* Insert the RJ45 connector into the computer's Ethernet port or a standard Ethernet switch and the other side into the RI10. Install the scanner as detailed in the Navico installation instructions.
+3G/4G:
+* Best:
+  * Connect the radome to the RI10.
+  * Connect the RI10 to 12V power.
+  * Cut the supplied Navico ethernet cable in half.
+  * Crimp on a RJ45 connector.
+  * Insert the RJ45 connector into the computer's Ethernet port or a standard Ethernet switch and the other side into the RI10. Install the scanner as detailed in the Navico installation instructions.
+* Alternate:
+  * Insert the RJ45 connector from the radar scanner into a standard Ethernet switch.
+  * Connect the black and red wire to power. Note that the negative cable can be smaller than the shield wire, which may also be black.
 
-If you bought a HALO or USA Lowrance 3G scanner:
-
-* Insert the RJ45 connector from the radar scanner into a standard Ethernet switch.
+If you bought a HALO:
+  * Insert the RJ45 connector from the radar scanner into a standard Ethernet switch.
+  * Connect the black wire to 0V and red and yellow wire to +12V or +24V.
 
 We recommend always using an ethernet switch in this setup to provide further electrical isolation between the scanner and the computer -- this makes your computer safer in case of lightning. If you connect the computer directly to the radar scanner you have a higher chance of lightning ruining your computer.
 
