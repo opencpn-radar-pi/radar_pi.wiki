@@ -2,12 +2,12 @@ The supported Raymarine radars are very easy to use with OpenCPN. All you need i
 
 You can add as many computers as desired, the system will allow operation from all connected MFDs (plotters) and computers.
 
-## Shared setup with a Raymarine MFD
+## E series displays
 
-The radars supported by the plugin are the _old_ radars, not the Quantum generation radars. See Most of these connect via a thick cable directly into a Radar display or an older MFD like the "E Series Classic legacy Display".
-
-These have a Seatalk _hs_ port, which is nothing else than Ethernet. The seatalk _hs_ physical connection is a standard RJ45 jack with a weatherproof collar.
+Older RD radars connect via a thick cable directly into a Radar display or an older MFD like the "E Series Classic legacy Display". These displays have a Seatalk _hs_ port, which is nothing else than Ethernet. The Seatalk _hs_ physical connection is a standard RJ45 jack with a weatherproof collar.
 
 Connect an Ethernet switch and link it to the Seatalk _hs_ port on your display.
 
-<< more to come >>
+## Newer radars with Ethernet port
+
+If you have one of the newer ones that has Ethernet or Seatalk _hs_ directly, connect that to an Ethernet switch.
