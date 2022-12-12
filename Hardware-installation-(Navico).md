@@ -2,7 +2,7 @@ The Navico radars are very easy to use with OpenCPN. All you need is a wired Eth
 
 You can add as many computers as desired, the system will allow operation from all connected MFDs (plotters) and computers.
 
-## RI10/11
+## RI10/11 when using a 3G or 4G radome
 
 In the 3G and 4G installation packages (except Lowrance 3G USA) the scanner also ships with a small black box -- either a RI10 with NMEA 2000 input or a RI11 with NMEA 0183. It uses the data from the heading sensor on the NMEA network to add this to the radar data.
 
