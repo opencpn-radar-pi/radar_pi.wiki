@@ -1,4 +1,4 @@
-The supported Raymarine radars are very easy to use with OpenCPN. All you need is a wired Ethernet connection.
+The [supported Raymarine radars](Raymarine-radome-model-support) are very easy to use with OpenCPN. All you need is a wired Ethernet connection.
 
 You can add as many computers as desired, the system will allow operation from all connected MFDs (plotters) and computers.
 
