@@ -29,9 +29,10 @@ The following pages document the plugin for end users:
 
 ## Radar recommendation
 
-There are two reasons that, if you are looking to buy a radar specifically for OpenCPN, we recommend that you buy a Navico HALO radar.
+There are a number of reasons why, if you are looking to buy a new radar specifically for OpenCPN, we recommend that you buy a Navico HALO radar.
 1. The three developers for this plugin that contribute to the central code all run Navico radars, so you get better support.
 2. They are technically better.
+3. They support dual range.
 
 Now you may argue that the Furuno or Garmin Fantom radars are "just as good", but these are not supported, so we don't know how good they are. The Quantum radar is modern, has instant-on and supports Doppler, but has a much lower maximum sharpness than the HALO radars; the number of 'pixels' that it produces is 2 to 3 times lower both in range and in angle.
 
