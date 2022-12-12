@@ -11,3 +11,7 @@ Connect an Ethernet switch and link it to the Seatalk _hs_ port on your display.
 ## Newer radars with Ethernet port
 
 If you have one of the newer ones (RD...D) with a model number ending in "D" for "Digital" that has an Ethernet RJ45 jack, or a Quantum radar, connect that directly to an Ethernet switch. If you have a Raymarine MFD, connect this to the switch as well.
+
+## Quantum with WiFi
+
+There have been several reports of this not working. To protect their installed base, Raymarine uses a special not-yet-discovered protocol to "unlock" the WiFi connection. 
