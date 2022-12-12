@@ -4,7 +4,9 @@ This is based on the Raymarine plugin project originally written by ab2nkovs who
 
 As far as we know this will support the RD4xxD models and possibly the older "Pathfinder" models attached to E series classic and maybe even RL/RC generation displays, but we'll see.
 
-Note that the common combo of an older Pathfinder analog radome with a (first gen) C series Classic or SL display cannot be used; this is an analog radome connected directly to the radar/chartplotter and neither the display nor scanner has a Seatalk _hs_ port. If your device has a **Raynet** connector, there are conversion cables to Seatalk _hs_ and this might work. Please let us know which device you have exactly, with the exact Ray device type, and which ports it has. 
+Note that the common combo of an older Pathfinder analog radome with a (first gen) C series Classic or SL display cannot be used; this is an analog radome connected directly to the radar/chartplotter and neither the display nor scanner has a Seatalk _hs_ port. The display _may_ have a _hsb2_ connector, but this is most likely 2.5 Mbit ARCNET (inferred by reading through the lines at [Troubleshooting hsb2 communications ](https://forum.raymarine.com/showthread.php?tid=3576) .)
+
+If your device has a **Raynet** connector, there are conversion cables to Seatalk _hs_ and this might work. When you get it to work, please let us know which device you have exactly, with the exact Ray device type, and which ports it has. 
 
 EVERYTHING YOU DO IS AT YOUR OWN RISK!!
 NOTE THAT THE AUTHORS DO NOT OWN OR HAVE ACCESS TO A RAYMARINE RADAR; IF YOU CAN'T FIND IT HERE PLEASE FIND OUT YOUR SELF AND INFORM US!!
@@ -24,9 +26,9 @@ NOTE THAT THE AUTHORS DO NOT OWN OR HAVE ACCESS TO A RAYMARINE RADAR; IF YOU CAN
 | RD424D  | Ethernet  | Magnetron + Digital | 24    |            | Yes            |
 | RD418HD | Ethernet  | Magnetron + Digital | 18    | MC/48      | ?              |
 | RD424HD | Ethernet  | Magnetron + Digital | 24    | MC/48      | ?              |
-| Q24C    | Eth+WiFi  | Full digital        | 24    |            | NY             |
-| Q24W    | WiFi      | Full digital        | 24    |            | NY             |
-| Q24D    | Eth+Wifi  | Chirp               | 24    | MC/48/DO   | NY             |
+| Q24C    | Eth+WiFi  | Full digital        | 24    |            | Yes(2)         |
+| Q24W    | WiFi      | Full digital        | 24    |            | Yes(2)         |
+| Q24D    | Eth+Wifi  | Chirp               | 24    | MC/48/DO   | Yes(2)         |
 
 Interface:
 * RL = Electronics is in RL Pathfinder display, which generates Ethernet data via Seatalk _hs_ port
@@ -41,4 +43,4 @@ Features:
 Plugin Support:
 * ? = We hope that this will work, we just don't know yet
 * Yes = This is what the original plugin by ab2knovs (https://github.com/ab2nkovs/RMRadar_pi) claimed to support
-* NY = Not yet, please help if you have such a scanner
+* Yes(2) = We _believe_ all Quantum radars work with our Quantum support, but it may be Quantum1 or Quantum2 only; please report any positive/negative results.
