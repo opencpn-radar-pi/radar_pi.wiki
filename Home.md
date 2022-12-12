@@ -9,7 +9,7 @@ The following radar scanners are supported:
 * Various [Raymarine radars](Raymarine-radome-model-support)
 * A simple emulator
 
-_WARNING_ Newer Garmin radars like xHD2 are NOT supported. Furuno radars and all others not in the above list are not supported.
+_WARNING_ Newer Garmin radars like xHD2 and Fantom are NOT supported. Furuno radars and all others not in the above list are not supported.
 
 The plugin can be operated as the only control station for your scanner, as it allows access to all setup operations such as antenna direction correction and antenna height, as well as cooperate in a multi-station setup -- whether multiple OpenCPN installations or one or more MFDs/plotters. In fact using a mixed setup is what 2 out of 3 developers use, and recommend (our laptops and tablets don't work nearly as well outside as the dedicated plotters.)
 
@@ -26,6 +26,18 @@ The following pages document the plugin for end users:
 1. [[Software installation]]
 1. [[Operation]]
 1. [[Preferences]]
+
+## Radar recommendation
+
+There are two reasons that, if you are looking to buy a radar specifically for OpenCPN, we recommend that you buy a Navico HALO radar.
+1. The three developers for this plugin that contribute to the central code all run Navico radars, so you get better support.
+2. They are technically better.
+
+Now you may argue that the Furuno or Garmin Fantom radars are "just as good", but these are not supported, so we don't know how good they are. The Quantum radar is modern, has instant-on and supports Doppler, but has a much lower maximum sharpness than the HALO radars; the number of 'pixels' that it produces is 2 to 3 times lower both in range and in angle.
+
+The Garmin radars that are currently supported are all (very) old magnetron style radars; this is fine if you already have one, but we don't recommend it for new buys. Also getting them to work is more involved.
+
+The older Raymarine RDxxD and Navico 3G/4G radars are no longer being produced; only get one if you can get one for a really, really good deal (sub $1000 for old stock, even less for 2nd hand.)
 
 ## Further development
 
