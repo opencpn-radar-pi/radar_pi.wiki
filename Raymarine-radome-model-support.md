@@ -1,4 +1,4 @@
-Release 5.2.0 contains support for (older) Raymarine radars.
+Release 5.2.0 contains support for various Raymarine radars.
 
 This is based on the Raymarine plugin project originally written by ab2nkovs who never contacted us and just cloned the original BR24 code and then published it here: https://github.com/ab2nkovs/RMRadar_pi -- never to be heard from again. 
 
@@ -24,8 +24,8 @@ NOTE THAT THE AUTHORS DO NOT OWN OR HAVE ACCESS TO A RAYMARINE RADAR; IF YOU CAN
 | RD424   | E         | Magnetron           | 24    |            | Yes            |
 | RD418D  | Ethernet  | Magnetron + Digital | 18    |            | Yes            |
 | RD424D  | Ethernet  | Magnetron + Digital | 24    |            | Yes            |
-| RD418HD | Ethernet  | Magnetron + Digital | 18    | MC/48      | ?              |
-| RD424HD | Ethernet  | Magnetron + Digital | 24    | MC/48      | ?              |
+| RD418HD | Ethernet  | Magnetron + Digital | 18    | MC/48      | Likely         |
+| RD424HD | Ethernet  | Magnetron + Digital | 24    | MC/48      | Likely         |
 | Q24C    | Eth+WiFi  | Full digital        | 24    |            | Yes(2)         |
 | Q24W    | WiFi      | Full digital        | 24    |            | Yes(2)         |
 | Q24D    | Eth+Wifi  | Chirp               | 24    | MC/48/DO   | Yes(2)         |
@@ -41,6 +41,7 @@ Features:
 * DO = Doppler, uses different color for targets getting nearer or further away
 
 Plugin Support:
-* ? = We hope that this will work, we just don't know yet
+* ? = This might work if you have Seatalk _hs_.
 * Yes = This is what the original plugin by ab2knovs (https://github.com/ab2nkovs/RMRadar_pi) claimed to support
+* Likely = These are newer than the old RD radars but older than Quantum. We suspect they might work and if not it should not be too difficult to adept them; but you may need a Raymarine MFD to analyze what works and what doesn't.
 * Yes(2) = We _believe_ all Quantum radars work with our Quantum support, but it may be Quantum1 or Quantum2 only; please report any positive/negative results.
