@@ -14,21 +14,21 @@ NOTE THAT THE AUTHORS DO NOT OWN OR HAVE ACCESS TO A RAYMARINE RADAR; IF YOU CAN
 
 ## List of Raymarine Radome models
 
-| Model   | Interface | Type                | Size  | Features   | Plugin Support |
-|---------|-----------|---------------------|-------|------------|----------------|
-| M92650  | RL/RC     | Magnetron           | 18    |            | ?              |
-| M92650S | RL/RC/E   | Magnetron           | 18    |            | ?              |
-| M92652  | RL/RC     | Magnetron           | 24    |            | ?              |
-| M92652S | RL/RC/E   | Magnetron           | 24    |            | ?              |
-| RD218   | E         | Magnetron           | 18    |            | Yes            |
-| RD424   | E         | Magnetron           | 24    |            | Yes            |
-| RD418D  | Ethernet  | Magnetron + Digital | 18    |            | Yes            |
-| RD424D  | Ethernet  | Magnetron + Digital | 24    |            | Yes            |
-| RD418HD | Ethernet  | Magnetron + Digital | 18    | MC/48      | Likely         |
-| RD424HD | Ethernet  | Magnetron + Digital | 24    | MC/48      | Likely         |
-| Q24C    | Eth+WiFi  | Full digital        | 24    |            | Yes(2)         |
-| Q24W    | WiFi      | Full digital        | 24    |            | Yes(2)         |
-| Q24D    | Eth+Wifi  | Chirp               | 24    | MC/48/DO   | Yes(2)         |
+| Model   | Interface | Type                | Size  | Features   | Plugin Support | User feedback |
+|---------|-----------|---------------------|-------|------------|----------------|---------------|
+| M92650  | RL/RC     | Magnetron           | 18    |            | ?              |               |
+| M92650S | RL/RC/E   | Magnetron           | 18    |            | ?              |               |
+| M92652  | RL/RC     | Magnetron           | 24    |            | ?              |               |
+| M92652S | RL/RC/E   | Magnetron           | 24    |            | ?              |               |
+| RD218   | E         | Magnetron           | 18    |            | Yes            |               |
+| RD424   | E         | Magnetron           | 24    |            | Yes            |               |
+| RD418D  | Ethernet  | Magnetron + Digital | 18    |            | Yes            | [Issue #261}(https://github.com/opencpn-radar-pi/radar_pi/issues/261) |
+| RD424D  | Ethernet  | Magnetron + Digital | 24    |            | Yes            |               |
+| RD418HD | Ethernet  | Magnetron + Digital | 18    | MC/48      | Likely         |               |
+| RD424HD | Ethernet  | Magnetron + Digital | 24    | MC/48      | Likely         |               |
+| Q24C    | Eth+WiFi  | Full digital        | 24    |            | Yes(2)         | [Works #252](https://github.com/opencpn-radar-pi/radar_pi/issues/252) |
+| Q24W    | WiFi      | Full digital        | 24    |            | Yes(2)         |               |
+| Q24D    | Eth+Wifi  | Chirp               | 24    | MC/48/DO   | Yes(2)         |               |
 
 Interface:
 * RL = Electronics is in RL Pathfinder display, which generates Ethernet data via Seatalk _hs_ port
