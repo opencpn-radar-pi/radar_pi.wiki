@@ -22,7 +22,7 @@ NOTE THAT THE AUTHORS DO NOT OWN OR HAVE ACCESS TO A RAYMARINE RADAR; IF YOU CAN
 | M92652S | RL/RC/E   | Magnetron           | 24    |            | ?              |               |
 | RD218   | E         | Magnetron           | 18    |            | Yes            |               |
 | RD424   | E         | Magnetron           | 24    |            | Yes            |               |
-| RD418D  | Ethernet  | Magnetron + Digital | 18    |            | Yes            | [Issue #261}(https://github.com/opencpn-radar-pi/radar_pi/issues/261) |
+| RD418D  | Ethernet  | Magnetron + Digital | 18    |            | Yes            | [Issue #261](https://github.com/opencpn-radar-pi/radar_pi/issues/261) |
 | RD424D  | Ethernet  | Magnetron + Digital | 24    |            | Yes            |               |
 | RD418HD | Ethernet  | Magnetron + Digital | 18    | MC/48      | Likely         |               |
 | RD424HD | Ethernet  | Magnetron + Digital | 24    | MC/48      | Likely         |               |
