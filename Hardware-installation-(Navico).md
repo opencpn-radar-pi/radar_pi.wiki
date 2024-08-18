@@ -53,7 +53,10 @@ We recommend always using an ethernet switch in this setup to provide further el
 
 ## Network setup
 
-The scanner and the displays communicate using a system called _multicast_. This has the advantage that the data only needs to be sent once, and is received by all displays. Uniquely, it also means that there is no issue with IP addresses, so there is no reliance on DHCP working. _Any IP address is acceptable for all Navico radars._
+The scanner and the displays communicate using a system called _multicast V4_. This has the advantage that the data only needs to be sent once, and is received by all displays. Uniquely, it also means that there is no issue with IP addresses, so there is no reliance on DHCP working. _Any IPv4 address is acceptable for all Navico radars._
+
+Check that your wired network card gets an IP address. This may be a fixed address, an address obtained from a DHCP server or an automatic IP address (range 169.254/16). On Microsoft Windows and older Linux systems, when there is no fixed address set and no DHCP server on the network, an automatic IP address will be assigned. On MacOS and newer Linux systems (amongst which are Ubuntu 22.04 and newer, Debian 12 (Bookworm) and newer) it may be that no IP address is assigned if you have a network that consists of just the radar and the computer you are running OpenCPN on. In that case, go into the network settings and assign a fixed address. Any will do, as long as it is different from any other IPv4 range. So if your WiFi network is 192.168.1.xxx, use something else like 192.168.2.1 or 10.99.99.1.
+
 
 ## Choosing an Ethernet switch
 
