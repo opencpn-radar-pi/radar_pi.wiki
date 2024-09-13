@@ -11,7 +11,7 @@ In the 3G and 4G installation packages (except Lowrance 3G USA) the scanner also
 
 This box also helps isolating the system electrically, and will improve protection of the computer from damage in case of electrical storms (lightning.)
 
-Note that this box is no longer needed with HALO radomes. HALO 3/4/6/8 apparently come with an interface box, but they don't inject heading we think.
+Note that this box is no longer needed with HALO radomes. HALO 3/4/6/8 apparently come with an interface box, but they don't inject heading.
 
 ## Shared setup with a Navico MFD
 
@@ -19,6 +19,7 @@ If you already have a Navico MFD installed the installation consists of:
 
 * Installing an Ethernet switch, or a WiFi router with a built in Ethernet switch. You need a wired port for each device -- the radar, the MFD(s) and the computer running OpenCPN.
 * Connect all devices to the switch.
+* Possibly: disconnect yellow wire between MFD and radar, and connect it to separate switch or red wire; see below.
 
 For HALO radars which come with a RJ45 at the end of the radar cable and a RJ45 to Yellow Navico converter cable, you can plug the radar cable into a standard switch directly, and use a standard RJ45 patch cable to connect the converter cable to the switch as well.
 
@@ -31,6 +32,17 @@ So for the case where you have a single MFD connected to a 3G/4G radar scanner:
 * Crimp on two RJ45 connectors.
 * Insert these into a switch.
 * Connect the computer to the switch as well.
+
+### Yellow wire
+
+The yellow wires in the power cable is used for a "power up" signal. 
+
+On an MFD this is both an input and an output. When tied to + (12/24V) it will always power up when the + (red) wire has a voltage. When it is not tied to +, it acts as an output and it will have a + like voltage when the MFD is switched on using its power button.
+
+On a radar this is an input only. The radar is only active when the yellow wire carries a voltage.
+
+So, if you want to use the radar with OpenCPN but without the MFD on, disconnect any link between the MFD's yellow wire and the radar's yellow wire, and connect the radar yellow wire either to the red wire (meaning it is on standby whenever its breaker is on) or connect it to a separate switch that then controls radar operation (if you don't have a separate breaker for the radar.)
+
 
 ## Installation with only a scanner
 
