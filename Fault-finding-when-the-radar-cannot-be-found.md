@@ -24,3 +24,4 @@ Here is a list of things to try. IF YOU SKIP ITEMS OR IGNORE ITEMS THIS IS AT YO
    * For Raymarine and Navico, double check that the ethernet interface is using DHCP. If there is a DHCP server, it will hand out an IP address. If not, the card will fall back to an _automatic_ IP address in the 192.168.x.x range. \
    * For Garmin, double check that the IP address is in the 172.16/20 range.
 5. Using Wireshark or some other tool, do you see packets from other devices on the Ethernet port?
+6. Disable the firewall on that Ethernet port completely, for now. Once you have it working, enable it again and create the necessary holes; probably the easiest is to allow OpenCPN(.app/exe) full access.
